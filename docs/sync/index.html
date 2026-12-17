@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Picture Dictionary · Sync</title>
+<style>
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:#f4f5fb;color:#1f2340;display:grid;place-items:center;min-height:100vh}
+main{width:min(440px,92vw);background:#fff;border-radius:22px;padding:26px 22px;box-shadow:0 10px 30px #1f234018;text-align:center}
+h1{font-size:21px;margin:8px 0}p{line-height:1.6;color:#4b5175;margin:8px 0}.big{font-size:46px}
+button,a.btn{display:block;width:100%;box-sizing:border-box;margin-top:14px;padding:14px;border:0;border-radius:14px;background:#4f46e5;color:#fff;font:inherit;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer}
+button.g{background:#fff;color:#1f2340;border:1px solid #d6d8e6}small{display:block;color:#7a7f9c;margin-top:14px;line-height:1.5}
+.err{color:#b91c1c}
+</style>
+</head>
+<body>
+<main id="m"><div class="big">☁️</div><h1 id="t">…</h1><p id="p"></p><div id="act"></div><small id="n"></small></main>
+<script>
+/* Picture Dictionary — Google Drive sync page.
+   The app opens this page with its progress in the URL fragment (never sent to any server).
+   After Google sign-in (scope: drive.appdata = a private app folder in the user's own Drive),
+   the page merges the progress with the copy saved in Drive, saves the result back to Drive,
+   and returns it to the app through the pictdict://sync link. */
+const CLIENT_ID='__CLIENT_ID__';
+const SCOPE='https://www.googleapis.com/auth/drive.appdata';
+const FILE='picture-dictionary-sync.json';
+const REDIRECT=location.origin+location.pathname;
+const L={
+ ar:{t:'مزامنة التقدّم',p:'سجّل الدخول بحساب Google لحفظ تقدّمك في Google Drive الخاص بك ونقله بين أجهزتك.',go:'تسجيل الدخول بحساب Google',busy:'جارٍ المزامنة…',ok:'تمت المزامنة ✓',okp:'ارجع إلى التطبيق لإكمال المزامنة.',back:'العودة إلى التطبيق',
+  err:'تعذّرت المزامنة',none:'افتح هذه الصفحة من التطبيق: الإعدادات ← المزامنة مع Google Drive.',cfg:'المزامنة لم تُفعَّل بعد.',note:'تُحفظ البيانات في مجلد خاص بالتطبيق داخل Google Drive الخاص بك، ولا يراها أحد غيرك. لا نحتفظ بأي نسخة.',priv:'سياسة الخصوصية'},
+ en:{t:'Sync your progress',p:'Sign in with Google to save your progress in your own Google Drive and move it between your devices.',go:'Sign in with Google',busy:'Syncing…',ok:'Synced ✓',okp:'Go back to the app to finish syncing.',back:'Back to the app',
+  err:'Sync failed',none:'Open this page from the app: Settings → Sync with Google Drive.',cfg:'Sync is not set up yet.',note:'Your data is stored in a private app folder in your own Google Drive. Nobody else can see it, and we keep no copy.',priv:'Privacy policy'},
+ es:{t:'Sincroniza tu progreso',p:'Inicia sesión con Google para guardar tu progreso en tu propio Google Drive y pasarlo entre tus dispositivos.',go:'Iniciar sesión con Google',busy:'Sincronizando…',ok:'Sincronizado ✓',okp:'Vuelve a la app para terminar.',back:'Volver a la app',
+  err:'No se pudo sincronizar',none:'Abre esta página desde la app: Ajustes → Sincronizar con Google Drive.',cfg:'La sincronización aún no está configurada.',note:'Tus datos se guardan en una carpeta privada de la app en tu propio Google Drive. Nadie más los ve y no guardamos ninguna copia.',priv:'Política de privacidad'},
+ fr:{t:'Synchronise ta progression',p:'Connecte-toi avec Google pour enregistrer ta progression dans ton propre Google Drive et la retrouver sur tes appareils.',go:'Se connecter avec Google',busy:'Synchronisation…',ok:'Synchronisé ✓',okp:'Retourne dans l’appli pour terminer.',back:'Retour à l’appli',
+  err:'Échec de la synchronisation',none:'Ouvre cette page depuis l’appli : Réglages → Synchroniser avec Google Drive.',cfg:'La synchronisation n’est pas encore configurée.',note:'Tes données sont dans un dossier privé de l’appli dans ton propre Google Drive. Personne d’autre ne les voit et nous n’en gardons aucune copie.',priv:'Politique de confidentialité'},
+ de:{t:'Fortschritt synchronisieren',p:'Melde dich mit Google an, um deinen Fortschritt in deinem eigenen Google Drive zu speichern und zwischen Geräten zu übertragen.',go:'Mit Google anmelden',busy:'Wird synchronisiert…',ok:'Synchronisiert ✓',okp:'Geh zurück in die App, um abzuschließen.',back:'Zurück zur App',
+  err:'Synchronisierung fehlgeschlagen',none:'Öffne diese Seite aus der App: Einstellungen → Mit Google Drive synchronisieren.',cfg:'Die Synchronisierung ist noch nicht eingerichtet.',note:'Deine Daten liegen in einem privaten App-Ordner in deinem eigenen Google Drive. Niemand sonst sieht sie, und wir behalten keine Kopie.',priv:'Datenschutzerklärung'},
+ tr:{t:'İlerlemeni eşitle',p:'İlerlemeni kendi Google Drive’ına kaydetmek ve cihazların arasında taşımak için Google ile giriş yap.',go:'Google ile giriş yap',busy:'Eşitleniyor…',ok:'Eşitlendi ✓',okp:'Bitirmek için uygulamaya dön.',back:'Uygulamaya dön',
+  err:'Eşitleme başarısız',none:'Bu sayfayı uygulamadan aç: Ayarlar → Google Drive ile eşitle.',cfg:'Eşitleme henüz ayarlanmadı.',note:'Verilerin kendi Google Drive’ındaki gizli bir uygulama klasöründe saklanır. Başka kimse göremez ve biz kopya tutmayız.',priv:'Gizlilik politikası'}};
+const ss=sessionStorage,$=id=>document.getElementById(id);
+const lang=(()=>{const h=new URLSearchParams(location.hash.slice(1));const l=h.get('l')||ss.getItem('pds-l')||(navigator.language||'en').slice(0,2);return L[l]?l:'en'})();
+const T=L[lang];document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+$('n').innerHTML='';$('n').append(T.note,' · ');const pa=document.createElement('a');pa.href='../privacy.html';pa.textContent=T.priv;$('n').append(pa);
+const show=(t,p,cls)=>{$('t').textContent=t;$('p').textContent=p||'';$('p').className=cls||'';$('act').innerHTML=''};
+const btn=(txt,fn,href)=>{const b=document.createElement(href?'a':'button');b.textContent=txt;if(href){b.href=href;b.className='btn'}else b.onclick=fn;$('act').append(b);return b};
+
+/* ---- encoding (same as the app) ---- */
+const b64u=u8=>{let s='';for(let i=0;i<u8.length;i+=0x8000)s+=String.fromCharCode.apply(null,u8.subarray(i,i+0x8000));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')};
+const ub64=t=>{t=t.replace(/-/g,'+').replace(/_/g,'/');while(t.length%4)t+='=';const s=atob(t),u=new Uint8Array(s.length);for(let i=0;i<s.length;i++)u[i]=s.charCodeAt(i);return u};
+async function zip(txt){if(!window.CompressionStream)return['0',b64u(new TextEncoder().encode(txt))];return['1',b64u(new Uint8Array(await new Response(new Blob([txt]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer()))]}
+async function unzip(z,d){const u=ub64(d);if(z!=='1')return new TextDecoder().decode(u);return await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('gzip'))).text()}
+
+/* ---- merge two progress snapshots: nothing learned on either device is lost ---- */
+function merge(a,b){const out=Object.assign({},b,a);const P=k=>{try{return JSON.parse(k)}catch(e){return null}};
+  for(const k of new Set([...Object.keys(a),...Object.keys(b)])){if(!(k in a)||!(k in b))continue;const x=P(a[k]),y=P(b[k]);if(x==null||y==null)continue;const base=k.split('@')[0];let r=x;
+    if(['pd-known','pd-path','pd-ddone','pd-sdone','pd-fav','pd-wfav','pd-badges'].includes(base)&&Array.isArray(x)&&Array.isArray(y))r=[...new Set([...x,...y])];
+    else if(['pd-wrong','pd-hardp','pd-sentw','pd-game','pd-act'].includes(base)&&typeof x==='object'&&typeof y==='object'){r=Object.assign({},y);for(const i in x)r[i]=Math.max(+x[i]||0,+y[i]||0)}
+    else if(base==='pd-srs'){r=Object.assign({},y);for(const i in x){const e=x[i],f=y[i];r[i]=!f||(e[1]>f[1])||(e[1]===f[1]&&e[0]>f[0])?e:f}}
+    else if(['pd-xp','pd-spok'].includes(base))r=Math.max(+x||0,+y||0);
+    else if(base==='pd-streak'){r=(x.last||0)>(y.last||0)||((x.last||0)===(y.last||0)&&(x.n||0)>=(y.n||0))?Object.assign({},x):Object.assign({},y);r.best=Math.max(x.best||0,y.best||0,r.n||0)}
+    else if(base==='pd-daily'){r=(x.d||0)>=(y.d||0)?Object.assign({},x):Object.assign({},y);r.tot=Math.max(x.tot||0,y.tot||0)}
+    else if(base==='pd-plan')r=(x.d||0)>=(y.d||0)?x:y;
+    else if(base==='pd-placed')r=x==='tested'&&y?y:x;
+    out[k]=JSON.stringify(r)}
+  return out}
+
+/* ---- Google Drive (appDataFolder) ---- */
+async function api(tok,url,opt={}){const r=await fetch(url,Object.assign({},opt,{headers:Object.assign({Authorization:'Bearer '+tok},opt.headers||{})}));if(!r.ok)throw new Error('drive '+r.status);return r}
+async function driveSync(tok,local){
+  const q=encodeURIComponent(`name='${FILE}'`);const l=await (await api(tok,`https://www.googleapis.com/drive/v3/files?spaces=appDataFolder&q=${q}&fields=files(id,modifiedTime)&orderBy=modifiedTime desc`)).json();
+  const id=l.files&&l.files[0]&&l.files[0].id;let remote={};
+  if(id){try{const j=await (await api(tok,`https://www.googleapis.com/drive/v3/files/${id}?alt=media`)).json();if(j&&j.app==='picture-dictionary'&&j.data)remote=j.data}catch(e){}}
+  const merged={app:'picture-dictionary',v:1,t:Date.now(),data:merge(local.data||{},remote)};const body=JSON.stringify(merged);
+  if(id)await api(tok,`https://www.googleapis.com/upload/drive/v3/files/${id}?uploadType=media`,{method:'PATCH',headers:{'Content-Type':'application/json'},body});
+  else{const fd=new FormData();fd.append('metadata',new Blob([JSON.stringify({name:FILE,parents:['appDataFolder']})],{type:'application/json'}));fd.append('file',new Blob([body],{type:'application/json'}));
+    await api(tok,'https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart',{method:'POST',body:fd})}
+  return merged}
+const backTo=(s,extra)=>'pictdict://sync#s='+encodeURIComponent(s)+extra;
+
+/* ---- flow ---- */
+(async()=>{const h=new URLSearchParams(location.hash.slice(1));
+  if(h.get('d')&&h.get('s')){/* step 1: arrived from the app */
+    if(!/^[0-9a-f]{24}$/.test(h.get('s')))return show(T.err,'',' err');
+    ss.setItem('pds-s',h.get('s'));ss.setItem('pds-z',h.get('z')||'0');ss.setItem('pds-d',h.get('d'));ss.setItem('pds-l',lang);history.replaceState(null,'',REDIRECT);}
+  else if(h.get('access_token')||h.get('error')){/* step 2: back from Google */
+    history.replaceState(null,'',REDIRECT);const s=ss.getItem('pds-s');
+    if(!s||h.get('state')!==s)return show(T.err,T.none,'err');
+    if(h.get('error')){ss.clear();show(T.err,h.get('error'),'err');btn(T.back,null,backTo(s,'&e='+encodeURIComponent(h.get('error'))));return}
+    show(T.busy,'');
+    try{const local=JSON.parse(await unzip(ss.getItem('pds-z'),ss.getItem('pds-d')));const merged=await driveSync(h.get('access_token'),local);
+      const[z,d]=await zip(JSON.stringify(merged));ss.clear();const u=backTo(s,'&z='+z+'&d='+d);
+      show(T.ok,T.okp);btn(T.back,null,u);setTimeout(()=>{location.href=u},400)}
+    catch(e){ss.clear();show(T.err,String(e.message||e).slice(0,80),'err');btn(T.back,null,backTo(s,'&e=drive'))}
+    return}
+  if(!ss.getItem('pds-s'))return show(T.t,T.none);
+  if(CLIENT_ID.startsWith('__'))return show(T.err,T.cfg,'err');
+  show(T.t,T.p);
+  btn(T.go,()=>{const u=new URL('https://accounts.google.com/o/oauth2/v2/auth');
+    u.search=new URLSearchParams({client_id:CLIENT_ID,redirect_uri:REDIRECT,response_type:'token',scope:SCOPE,state:ss.getItem('pds-s'),include_granted_scopes:'true'}).toString();location.href=u.toString()});
+})();
+</script>
+</body>
+</html>
