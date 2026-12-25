@@ -21,7 +21,7 @@ button.g{background:#fff;color:#1f2340;border:1px solid #d6d8e6}small{display:bl
    The app opens this page with its progress in the URL fragment (never sent to any server).
    After Google sign-in (scope: drive.appdata = a private app folder in the user's own Drive),
    the page merges the progress with the copy saved in Drive, saves the result back to Drive,
-   and returns it to the app through the pictdict://sync link. */
+   and returns it to the app through the pictdict://sync link (pdflutter://sync for the Flutter app). */
 const CLIENT_ID='688272982110-aeg990esrs1qj9v515nd97g3e0q60vro.apps.googleusercontent.com';
 const SCOPE='https://www.googleapis.com/auth/drive.appdata';
 const FILE='picture-dictionary-sync.json';
@@ -77,13 +77,14 @@ async function driveSync(tok,local){
   else{const fd=new FormData();fd.append('metadata',new Blob([JSON.stringify({name:FILE,parents:['appDataFolder']})],{type:'application/json'}));fd.append('file',new Blob([body],{type:'application/json'}));
     await api(tok,'https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart',{method:'POST',body:fd})}
   return merged}
-const backTo=(s,extra)=>'pictdict://sync#s='+encodeURIComponent(s)+extra;
+const RET=ss.getItem('pds-r')==='pdflutter'?'pdflutter':'pictdict';/* read before ss.clear() */
+const backTo=(s,extra)=>RET+'://sync#s='+encodeURIComponent(s)+extra;
 
 /* ---- flow ---- */
 (async()=>{const h=new URLSearchParams(location.hash.slice(1));
   if(h.get('d')&&h.get('s')){/* step 1: arrived from the app */
     if(!/^[0-9a-f]{24}$/.test(h.get('s')))return show(T.err,'',' err');
-    ss.setItem('pds-s',h.get('s'));ss.setItem('pds-z',h.get('z')||'0');ss.setItem('pds-d',h.get('d'));ss.setItem('pds-l',lang);history.replaceState(null,'',REDIRECT);}
+    ss.setItem('pds-s',h.get('s'));ss.setItem('pds-z',h.get('z')||'0');ss.setItem('pds-d',h.get('d'));ss.setItem('pds-l',lang);ss.setItem('pds-r',h.get('r')==='pdflutter'?'pdflutter':'pictdict');history.replaceState(null,'',REDIRECT);}
   else if(h.get('access_token')||h.get('error')){/* step 2: back from Google */
     history.replaceState(null,'',REDIRECT);const s=ss.getItem('pds-s');
     if(!s||h.get('state')!==s)return show(T.err,T.none,'err');
