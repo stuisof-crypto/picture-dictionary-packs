@@ -7,4 +7,6 @@ zht.json is zh.json converted to Traditional script with OpenCC.
 
 Sources and licences: see https://omwn.org/ (each wordnet keeps its own open
 licence, e.g. CC BY, CC BY-SA, MIT) and https://wordnet.princeton.edu/license-and-commercial-use.
-Generator: tool/gl_omw.py in the app repository.
+Hand-written (machine, unreviewed) glosses of the 1,458 core words for languages
+OMW lacks come from tool/gl/<code>.txt, merged by tool/gl_merge.py.
+Generators: tool/gl_omw.py and tool/gl_merge.py in the app repository.
