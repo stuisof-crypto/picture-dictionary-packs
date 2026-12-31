@@ -1,0 +1,860 @@
+key,word,decision,reason
+actions_1,walk,keep,verified clear match in topic context
+actions_2,swim,keep,verified clear match in topic context
+actions_7,drink,keep,verified clear match in topic context
+actions_9,cook,replace,replaced bad v3 photo with verified Agdz-rosino-05.jpg (CC BY-SA 2.0)
+actions_10,drive,replace,replaced bad v3 photo with verified Convertible_Mercedes_Car_Driving_On_A_Highway.jpg (CC BY-SA 4.0)
+actions_11,fly,keep,verified clear match in topic context
+actions_12,sing,keep,verified clear match in topic context
+actions_13,dance,keep,verified clear match in topic context
+actions_14,play,keep,verified clear match in topic context
+actions_16,speak,keep,verified clear match in topic context
+actions_19,laugh,replace,replaced bad v3 photo with verified Laughing_boy_at_golden_hour.jpg (CC BY-SA 4.0)
+actions_24,pay,keep,verified clear match in topic context
+actions_25,wash,keep,verified clear match in topic context
+actions_28,help,delete,ambiguous: crowd distribution scene does not clearly show help
+actions_30,sit,keep,verified clear match in topic context
+actions_31,stand,delete,unrelated: cornfield with nobody clearly standing
+actions_33,wave,delete,wrong meaning: water ripple instead of waving hand
+actions_34,clap,replace,replaced bad v3 photo with verified Arabic_arts_festival_applause.jpg (CC BY 2.0)
+actions_35,pray,keep,verified clear match in topic context
+actions_36,lift,delete,ambiguous: complex military recovery vehicle crane
+actions_37,draw,delete,document/book cover text instead of someone drawing
+agri_16,soil salinity,keep,verified clear match in topic context
+agri_22,agricultural engineer,keep,verified clear match in topic context
+aircraftparts_4,tail,replace,replaced bad v3 photo with verified Empennage_components_FAA_GFH.svg (Public domain)
+aircraftparts_5,engine,replace,replaced bad v3 photo with verified F100_F-15_engine.JPG (Public domain)
+aircraftparts_13,fuel tank,delete,wrong topic: rural heating oil tank instead of aircraft fuel tank
+airdefense_5,air threat,delete,unrelated: person cutting metal with sparks
+airdefense_7,friendly aircraft,delete,wrong meaning: burning plane wreck instead of friendly aircraft
+airdefense_10,early warning,delete,duplicate/civilian street siren instead of military air defense radar
+airdefense_12,engage,delete,brand/wrong meaning: heavy metal band Killswitch Engage concert
+airdefense_14,air raid shelter,keep,verified clear match in topic context
+airdefense_16,air defense battery,replace,replaced bad v3 photo with verified Бойові_стрільби_зенітних_ракетних_підрозділів_Повітряних_Сил_та_Сухопутних_військ_ЗС_України_(31894602128).jpg (CC BY-SA 2.0)
+airdefense_18,altitude,replace,replaced bad v3 photo with verified 3-Pointer_Altimeter.svg (Public domain)
+airops_12,ordnance,replace,replaced bad v3 photo with verified A_close_up_of_0.50_Caliber_(12.7_mm)_Browning_Ball_M33_Ammunition_loaded_onto_a_Browning_M2_HB_0.50_caliber_heavy_machine.JPEG (Public domain)
+airops_17,flight plan,delete,unreadable archival Apollo moon trajectory diagram
+airport_1,arrivals,delete,unrelated: historical B&W immigrants photo
+airport_15,security check,replace,replaced bad v3 photo with verified VTBS-luggage_screening.JPG (Public domain)
+alphabet_0,Alfa,keep,verified CC0 card
+alphabet_1,Bravo,keep,verified CC0 card
+alphabet_2,Charlie,keep,verified CC0 card
+alphabet_3,Delta,keep,verified CC0 card
+alphabet_4,Echo,keep,verified CC0 card
+alphabet_5,Foxtrot,keep,verified CC0 card
+alphabet_6,Golf,keep,verified CC0 card
+alphabet_7,Hotel,keep,verified CC0 card
+alphabet_8,India,keep,verified CC0 card
+alphabet_9,Juliett,keep,verified CC0 card
+alphabet_10,Kilo,keep,verified CC0 card
+alphabet_11,Lima,keep,verified CC0 card
+alphabet_12,Mike,keep,verified CC0 card
+alphabet_13,November,keep,verified CC0 card
+alphabet_14,Oscar,keep,verified CC0 card
+alphabet_15,Papa,keep,verified CC0 card
+alphabet_16,Quebec,keep,verified CC0 card
+alphabet_17,Romeo,keep,verified CC0 card
+alphabet_18,Sierra,keep,verified CC0 card
+alphabet_19,Tango,keep,verified CC0 card
+alphabet_20,Uniform,keep,verified CC0 card
+alphabet_21,Victor,keep,verified CC0 card
+alphabet_22,Whiskey,keep,verified CC0 card
+alphabet_23,X-ray,keep,verified CC0 card
+alphabet_24,Yankee,keep,verified CC0 card
+alphabet_25,Zulu,keep,verified CC0 card
+articles_1,an apple,delete,wrong meaning: Apple headquarters building instead of an apple
+articles_2,an hour,replace,"replaced bad v3 photo with verified Pendulum_clock_by_Jacob_Kock,_antique_furniture_photography,_IMG_0931_edit.jpg (CC0)"
+articles_3,a university,delete,unclear: seated bronze statue does not show a university
+articles_5,the sun,keep,verified clear match in topic context
+articles_13,at night,keep,verified clear match in topic context
+atc_3,airspace,delete,unclear: person using binoculars at window
+atc_5,call sign,delete,unrelated: fire extinguisher on wall
+atc_6,frequency,delete,unclear: dark console does not depict frequency
+atc_7,clearance,delete,unrelated: sailors inflating rubber boat
+atc_9,cleared to land,delete,unrelated: hillside landscape/ruins
+atc_11,approach,delete,"unclear: fighter jet flying over desert, not landing approach"
+atc_15,heading,delete,unrelated: mountain highway road
+atc_17,waypoint,keep,verified clear match in topic context
+atc_18,IFF,delete,"unrelated: soldier with rangefinder binoculars, not IFF"
+atsea_1,nautical chart,keep,verified clear match in topic context
+atsea_8,nautical mile,delete,unclear: cruise ship does not show nautical mile
+atsea_9,knot,keep,verified clear match in topic context
+atsea_11,current,delete,wrong meaning/duplicate: shallow river stream (shared with electricity_10)
+atsea_14,depth,delete,wrong meaning/duplicate: depth charge explosion splash
+atsea_17,patrol,replace,replaced bad v3 photo with verified Iraqi_Patrol_boat_Fatah.jpg (Public domain)
+atsea_21,distress signal,delete,unclear: dark historical shipwreck painting with no clear signal
+atsea_23,rescue at sea,keep,verified clear match in topic context
+banking_4,balance,delete,wrong meaning: antique brass weighing scale instead of bank balance
+banking_5,PIN,delete,unrelated: aerial landscape of town
+banking_12,bill,delete,wrong meaning: bird beak/bill instead of financial bill
+base_0,military base,delete,unrelated clipart logo reading CORPORATIONS
+base_2,camp,delete,wrong meaning: summer camp sign Camp Caribou instead of military camp
+base_4,main gate,delete,wrong topic: stone palace entrance instead of military base main gate
+base_11,hangar,keep,verified clear match in topic context
+bathroom_8,mirror,keep,verified clear match in topic context
+bedroom_3,sheet,replace,replaced bad v3 photo with verified Prześcieradło.jpg (CC BY-SA 2.5)
+bedroom_5,wardrobe,keep,verified clear match in topic context
+bedroom_8,alarm clock,keep,verified clear match in topic context
+body_17,heart,keep,verified clear match in topic context
+body_26,heart (organ),delete,unclear/redundant: surreal outdoor sculpture holding heart
+business_6,client,delete,unrelated: two musicians performing on dark stage
+business_12,accounting,delete,unreadable antique handwritten diary page
+business_15,supplier,delete,brand/unclear: woman at 2024 Suppliers Conference podium
+business_17,training course,delete,unclear: dark crowded bunk room
+business_19,promotion,delete,unrelated: outdoor festival tents
+business_20,resign,delete,unrelated: police officers on street
+callfire_2,forward observer,delete,unclear: camouflaged tank turret with no observer visible
+callfire_5,target,delete,document: old archival card photo
+callfire_7,adjust fire,delete,ambiguous: mortar firing does not depict adjusting fire
+callfire_8,fire for effect,delete,document: archival WWII photo card
+callfire_10,drop,delete,wrong meaning: paratroopers dropping instead of artillery range drop
+callfire_14,splash,delete,wrong meaning: breaching whale splash instead of artillery splash
+callfire_17,danger close,delete,unrelated: forest wildfire smoke
+callfire_20,rounds,delete,wrong meaning: round objects (pool balls/coasters) instead of artillery rounds
+car_9,horn,replace,replaced bad v3 photo with verified Horn_(instrument).jpg (CC BY-SA 3.0)
+carparts_17,exhaust,replace,replaced bad v3 photo with verified Jeep_2.5_liter_4-cylinder_engine_chromed_m.jpg (Public domain)
+carproblems_1,dead battery,delete,"inaccurate: shows 100%/50%/25% AA batteries, none dead and not car battery"
+carproblems_10,vibration,delete,unrelated: blue sculpture on grass
+carproblems_14,replace,delete,unrelated: street scene with truck
+carproblems_15,tighten,delete,unclear: dark interior with soldiers
+cas_1,air support request,delete,unrelated: airshow fire wall with spectators
+cas_2,JTAC,delete,unrelated: foggy trees with tiny dot in sky
+cas_3,forward air controller,delete,brand/wrong meaning: Nintendo Switch game controller
+cas_4,troops in contact,delete,unclear: old B&W WWII landing photo
+cas_6,on station,delete,unrelated: WWII officers standing by plane
+cas_7,9-line brief,delete,unrelated: close-up of soldiers' faces
+cas_9,grid coordinates,delete,"unrelated: camouflaged soldier in woods, no grid map"
+cas_11,target description,delete,unclear: composite missile and aircraft photo
+cas_12,friendly forces,delete,unrelated: two soldiers doing push-ups
+cas_13,enemy position,delete,ambiguous: smoky tank could be friendly or enemy
+cas_14,danger close,delete,wrong meaning: sign reading DANGER DIESEL FUEL
+cas_17,time on target,delete,unrelated: ruined burned building facade
+cbrn_1,"Gas, gas, gas!",delete,unrelated: people relaxing in park by harbor
+cbrn_12,detection paper,delete,unrelated: man drawing at desk
+cbrn_15,exposure,delete,wrong meaning: long-exposure Ferris wheel photo instead of CBRN exposure
+cbrn_16,symptoms,delete,unreadable document: tiny medical table text
+celebrations_0,Eid,keep,verified clear match in topic context
+celebrations_4,party,delete,ambiguous: food plates on table without people celebrating
+celebrations_17,guests,delete,ambiguous: dated group photo does not clearly indicate guests
+children_19,bedtime story,keep,verified clear match in topic context
+civildefense_5,ladder,replace,replaced bad v3 photo with verified Ladder.webp (CC0)
+civildefense_11,evacuate,delete,unrelated: military drone silhouette
+classroomlang_0,Open your books.,replace,replaced bad v3 photo with verified Afghan_textbooks_in_Pashto.jpg (Public domain)
+clothdetail_7,size,replace,replaced bad v3 photo with verified Body_measures_SVG.svg (CC BY-SA 3.0)
+clothdetail_9,medium,delete,wrong meaning: plant seedling in soil growing medium
+clothdetail_14,wool,keep,verified clear match in topic context
+clothdetail_16,silk,keep,verified clear match in topic context
+colors_0,red,keep,verified CC0 card
+colors_1,orange,keep,verified CC0 card
+colors_2,yellow,keep,verified CC0 card
+colors_3,green,keep,verified CC0 card
+colors_4,blue,keep,verified CC0 card
+colors_5,purple,keep,verified CC0 card
+colors_6,pink,keep,verified CC0 card
+colors_7,brown,keep,verified CC0 card
+colors_8,black,keep,verified CC0 card
+colors_9,white,keep,verified CC0 card
+colors_10,gray,keep,verified CC0 card
+colors_11,gold,keep,verified CC0 card
+colors_12,silver,keep,verified CC0 card
+colors_13,navy blue,keep,verified CC0 card
+colors_14,turquoise,keep,verified CC0 card
+colors_15,beige,keep,verified CC0 card
+cooking_2,chop,replace,replaced bad v3 photo with verified Chopping_Board.jpg (CC BY-SA 3.0)
+cooking_8,roast,keep,verified clear match in topic context
+cooking_12,stove,keep,verified clear match in topic context
+cooking_17,bowl,replace,"replaced bad v3 photo with verified China,_Jiangxi_province,_Jingdezhen,_Ming_dynasty_(1368-1644),_Xuande_mark_-_Bowl_with_Decoration_of_the_""Three_Friends""_-_1953.631_-_Cleveland_Museum_of_Art.tif (CC0)"
+cooking_21,defrost,delete,unrelated: choir singing on stage in red robes
+countries_0,Iraq,keep,verified flag
+countries_1,Saudi Arabia,keep,verified flag
+countries_2,Kuwait,keep,verified flag
+countries_4,Qatar,keep,verified flag
+countries_5,Bahrain,keep,verified flag
+countries_6,Oman,replace,replaced bad v3 photo with verified Flag_of_Oman.svg (Public domain)
+countries_7,Yemen,keep,verified flag
+countries_8,Jordan,keep,verified flag
+countries_9,Syria,keep,verified flag
+countries_10,Lebanon,keep,verified flag
+countries_11,Palestine,keep,verified flag
+countries_12,Egypt,keep,verified flag
+countries_13,Sudan,keep,verified flag
+countries_14,Libya,keep,verified flag
+countries_15,Tunisia,keep,verified flag
+countries_16,Algeria,keep,verified flag
+countries_17,Morocco,keep,verified flag
+countries_18,Turkey,keep,verified flag
+countries_19,Iran,keep,verified flag
+countries_20,United Kingdom,keep,verified flag
+countries_21,United States,keep,verified flag
+countries_22,Canada,keep,verified flag
+countries_23,France,keep,verified flag
+countries_24,Germany,keep,verified flag
+countries_25,Italy,keep,verified flag
+countries_26,Spain,keep,verified flag
+countries_27,Russia,keep,verified flag
+countries_28,China,keep,verified flag
+countries_29,Japan,keep,verified flag
+countries_30,India,keep,verified flag
+countries_31,Brazil,keep,verified flag
+countries_32,Australia,keep,verified flag
+courtesy_8,Halt! Who goes there?,delete,unrelated: rural railway station sign
+courtesy_14,leave,delete,wrong meaning: green tree leaf instead of military leave
+courtesy_15,curfew,delete,unclear/news screenshot: SWAT vehicle with broadcast logo (duplicate)
+courtesy_16,barracks,keep,verified clear match in topic context
+courtesy_17,flag,keep,verified clear match in topic context
+cyber_0,cyber security,delete,document/personal info: certificate with individual's full name
+cyber_6,spam,delete,brand/wrong meaning: cans of SPAM canned meat
+cyber_8,strong password,delete,document: photo of printed Wi-Fi password sheet
+cyber_10,data breach,keep,verified clear match in topic context
+cyber_12,security update,delete,unrelated: woman standing outdoors
+describe_1,short,delete,unrelated: ticket vending machine
+describe_4,strong,delete,unrelated: tulip flower
+describe_5,young,replace,replaced bad v3 photo with verified Curiosità_di_bambino.jpg (CC BY-SA 4.0)
+describe_11,straight hair,keep,verified clear match in topic context
+describe_13,beard,keep,verified clear match in topic context
+describe_17,friendly,delete,ambiguous: mountain climbers on cliff
+describe_20,serious,delete,ambiguous: identifiable selfie of person in cap
+describe_22,kind,delete,unrelated: portrait of US politician
+describe_23,brave,delete,unrelated: 16th-century woodcut portrait
+disasters_6,volcano,keep,verified clear match in topic context
+disasters_14,evacuate,replace,replaced bad v3 photo with verified Rita_evacuees_from_Houston_Texas_September_21_2005.jpg (Public domain)
+disasters_17,aid,replace,replaced bad v3 photo with verified US_Navy_100125-N-6266K-238_A_Red_Cross_worker_picks_up_a_humanitarian_box_to_give_to_an_earthquake_survivor_in_Port-au-Prince.jpg (Public domain)
+disasters_18,survivor,delete,brand/wrong meaning: Survivor R armored vehicle
+drawing_5,scale,delete,unrelated/duplicate: bunch of tulips
+drawing_8,3D model,keep,verified clear match in topic context
+drawing_9,sketch,delete,"unrelated: two highlighter pens, no sketch"
+drawing_11,specifications,delete,brand/product: Flipper Zero gadget on box
+drawing_12,bill of quantities,delete,wrong meaning: cafe receipt with coins
+drawing_17,revision,delete,unrelated: dark hallway/corridor
+drilling_0,exploration,delete,unclear: desert rock/sand pit
+drilling_1,seismic survey,keep,verified clear match in topic context
+drilling_9,derrick,delete,wrong topic: marble quarry cranes instead of oil drilling derrick
+drilling_12,mud pump,keep,verified clear match in topic context
+drilling_14,casing,keep,verified clear match in topic context
+drilling_19,pump jack,delete,wrong diagram: wellbore casing diagram instead of horsehead pump jack
+drilling_23,petroleum engineer,delete,brand/product: Enverus corporate trade show booth
+electrical_13,wiring diagram,replace,replaced bad v3 photo with verified Lespaulwiringdiagram.gif (Public domain)
+electricity_10,current,replace,replaced bad v3 photo with verified Ohm's_Law_with_Voltage_source_TeX.svg (CC0)
+electricity_12,resistance,replace,replaced bad v3 photo with verified Electronic-Axial-Lead-Resistors-Array.png (Public domain)
+electricity_15,direct current,replace,replaced bad v3 photo with verified Types_of_current.svg (Public domain)
+electricity_16,circuit,keep,verified clear match in topic context
+electricity_18,earth (ground),replace,replaced bad v3 photo with verified HomeEarthRodAustralia1.jpg (CC BY-SA 3.0)
+embassy_7,fee,delete,unrelated/duplicate: outdoor flags and German sign
+embassy_8,tourist visa,keep,verified clear match in topic context
+embassy_9,student visa,keep,verified clear match in topic context
+embassy_12,customs,keep,verified clear match in topic context
+embassy_14,immigration,keep,verified clear match in topic context
+embassy_18,approved,delete,unrelated/duplicate: building and parking lot
+emergency_17,thief,delete,unclear: 19th-century painting of baker/maid
+energy_15,demand,delete,unrelated: portrait of man in glasses
+energy_17,carbon emissions,delete,unreadable academic soil anaerobic digestion diagram
+engconcepts_0,load,delete,unclear: concrete canal lock structure
+engconcepts_1,force,keep,verified clear match in topic context
+engconcepts_2,stress,delete,wrong meaning: French mental stress cartoon instead of mechanical stress
+engconcepts_3,strength,delete,unclear: dark industrial press machine
+engconcepts_5,compression,keep,verified clear match in topic context
+engconcepts_6,bending,keep,verified clear match in topic context
+engconcepts_8,safety factor,delete,text poster: cropped safety slogan poster
+engconcepts_9,testing,delete,ambiguous: classroom table with laptops
+engconcepts_12,project,delete,ambiguous: unfinished wooden framing
+engconcepts_15,cost,delete,unrelated: two soldiers at desk
+engconcepts_20,contract,delete,unrelated: old B&W bank lobby
+engconcepts_22,invoice,delete,unreadable archival 18th-century handwritten bill (duplicate)
+engfields_2,mechanical engineering,keep,verified clear match in topic context
+engfields_5,petroleum engineering,delete,unrelated: university crowd at Barishal Engineering hall
+engfields_15,architect,delete,unclear: B&W photo of man at easel
+engfields_17,consultant,delete,unrelated: framed Chinese certificate on wall
+engfields_19,foreman,delete,wrong meaning: Foreman City Hall building sign
+entertainment_4,actor,delete,ambiguous: dark portrait does not show actor
+entertainment_5,actress,delete,ambiguous: casual portrait does not show actress
+entertainment_19,subtitles,keep,verified clear match in topic context
+entertainment_20,channel,delete,wrong meaning/duplicate: waterway channel posts instead of TV channel
+environment_2,air pollution,keep,verified clear match in topic context
+environment_4,recycling,keep,verified clear match in topic context
+environment_14,save water,delete,wrong meaning/duplicate: water buffalo
+environment_15,save energy,delete,unreadable infographic text poster
+eod_1,IED,replace,replaced bad v3 photo with verified IED_Baghdad_from_munitions.jpg (Public domain)
+eod_3,bomb disposal,keep,verified clear match in topic context
+eod_5,bomb disposal robot,delete,"unclear: military truck parked on street, robot not clearly visible"
+eod_12,detonator,keep,verified clear match in topic context
+eod_13,trigger,delete,wrong meaning: cowboy Roy Rogers on horse named Trigger
+eod_19,route clearance,keep,verified clear match in topic context
+ew_2,interception,delete,wrong meaning: American football interception instead of signal interception
+ew_4,transmitter,keep,verified clear match in topic context
+ew_6,frequency,delete,ambiguous/duplicate: antique wooden radio box
+ew_11,radio silence,delete,brand/wrong meaning: rock band Radio Silence on stage (duplicate)
+ew_13,deception,delete,unrelated/duplicate: suburban building under sky
+factory_9,worker,keep,verified clear match in topic context
+factory_13,shift,delete,wrong meaning: typewriter SHIFT KEY instead of work shift
+factory_23,product,delete,ambiguous: messy unlabeled industrial chemical jugs
+factory_25,packaging,delete,unclear: crumpled green plastic wrappers
+family_24,single father,delete,wrong subject/duplicate: mother holding child (duplicate of single mother)
+family_26,family tree,delete,"wrong meaning/duplicate: archival portrait, not a family tree"
+feelings_0,happy,replace,replaced bad v3 photo with verified Little_kid_smiling..jpg (CC BY-SA 4.0)
+feelings_1,sad,delete,unrelated: sunny village street
+feelings_2,angry,replace,"replaced bad v3 photo with verified Angry_man_with_clenched_fist,_photo.jpg (CC0)"
+feelings_4,sleepy,keep,verified clear match in topic context
+feelings_6,surprised,delete,unclear: dark baroque oil painting
+feelings_9,cold,replace,"replaced bad v3 photo with verified Antarctic_iceberg,_2001_-2.jpg (CC BY 2.0)"
+feelings_10,confused,keep,verified clear match in topic context
+feelings_11,embarrassed,keep,verified clear match in topic context
+feelings_13,worried,keep,verified clear match in topic context
+feelings_15,calm,keep,verified clear match in topic context
+feelings_17,laughing,keep,verified clear match in topic context
+feelings_18,crying,keep,verified clear match in topic context
+feelings_19,sick,delete,unclear: dark 19th-century engraving
+finance_0,invoice,delete,unreadable archival 18th-century bill (duplicate)
+finance_1,receipt,delete,unreadable 1913 handwritten note
+finance_4,expenses,delete,unrelated: brown carpet/dirt texture
+finance_5,profit,delete,unreadable tiny spreadsheet screenshot
+finance_7,tax,delete,unrelated: orange cat sleeping on desk
+finance_8,salary,delete,document: 1865 US Treasury warrant
+finance_10,balance sheet,delete,unreadable tiny spreadsheet screenshot
+finance_14,interest rate,delete,brand sign: Malawi Savings Bank Ltd. rate board
+finance_15,cost,delete,unrelated: old B&W contour map
+finance_16,price,delete,unreadable tiny economics diagram
+finance_19,contract value,delete,unreadable cropped GAO chart
+finance_20,audit,delete,unreadable cropped audit diagram
+finishing_4,electrical wiring,delete,cropped schematic symbols diagram
+finishing_6,false ceiling,keep,verified clear match in topic context
+firstaid_2,breathing,replace,replaced bad v3 photo with verified CPR_training-04.jpg (CC BY-SA 2.0 fr)
+firstaid_5,recovery position,keep,verified clear match in topic context
+firstaid_13,call for help,delete,ambiguous/UK-specific: people holding giant 111 NHS sign
+forces_18,troops,keep,verified clear match in topic context
+forces_19,squad,keep,verified clear match in topic context
+forces_20,platoon,keep,verified clear match in topic context
+forces_24,division,delete,unclear: historical painting of chaotic battle
+forces_25,corps,delete,wrong meaning: French town named Corps
+forces_26,ministry of defense,keep,verified clear match in topic context
+frequency_0,always,keep,verified CC0 card
+frequency_1,usually,keep,verified CC0 card
+frequency_2,often,keep,verified CC0 card
+frequency_3,sometimes,keep,verified CC0 card
+frequency_4,rarely,keep,verified CC0 card
+frequency_5,never,keep,verified CC0 card
+gear_18,combat knife,keep,verified clear match in topic context
+gear_22,tent,keep,verified clear match in topic context
+gear_23,canteen,replace,replaced bad v3 photo with verified Military_Canteen_7984.jpg (CC BY-SA 4.0)
+gear_24,ration,replace,replaced bad v3 photo with verified MRE_7862.jpg (CC BY-SA 4.0)
+govoffice_11,queue,keep,verified clear match in topic context
+govoffice_15,fee,delete,unrelated/duplicate: outdoor flags and German sign
+govoffice_17,approved,delete,unrelated/duplicate: building and parking lot
+govoffice_20,official letter,delete,unrelated: 1913 Woman Suffrage Procession poster
+hardware_17,scanner,replace,replaced bad v3 photo with verified Epson_V850_scanner_open_20230920.jpg (CC BY-SA 4.0)
+hardware_18,UPS,keep,verified clear match in topic context
+health_0,fever,keep,verified clear match in topic context
+health_1,cold,delete,brand/wrong meaning: rock band Cold on stage (duplicate)
+health_2,headache,keep,verified clear match in topic context
+health_15,doctor,delete,unclear: 18th-century caricature cartoon
+hobbies_5,saxophone,keep,verified clear match in topic context
+hobbies_22,movies,keep,verified clear match in topic context
+homerepair_0,leak,delete,unrelated/duplicate: tree bark/fungus instead of leak
+homerepair_3,power cut,keep,verified clear match in topic context
+homerepair_10,ladder,replace,replaced bad v3 photo with verified Ladder.webp (CC0)
+homerepair_12,electrician,keep,verified clear match in topic context
+homerepair_14,toolbox,keep,verified clear match in topic context
+hospital_4,ward,delete,unrelated: snowy rural hillside town
+hospital_8,reception,keep,verified clear match in topic context
+hospital_9,outpatient clinic,replace,"replaced bad v3 photo with verified Legionowo,_Poliklinika_Wojskowa_-_fotopolska.eu_(343207).jpg (CC BY-SA 3.0)"
+hotel_0,reception,keep,verified clear match in topic context
+hotel_6,room key,replace,"replaced bad v3 photo with verified Rumsdörr,_Rica_Talk_Hotel.jpg (Public domain)"
+hotel_7,breakfast included,delete,unrelated: vintage paper tickets
+hotel_13,deposit,delete,wrong meaning: mineral crystal deposit instead of hotel deposit
+hotel_17,round trip,delete,unrelated: Japanese temple hall interior
+hotel_20,complaint,delete,unrelated/duplicate: scaffolding at night
+house_3,door,delete,wrong object: B&W prison bars drawing instead of house door
+house_12,plug,replace,replaced bad v3 photo with verified French-power-socket.jpg (Public domain)
+house_17,ladder,replace,replaced bad v3 photo with verified Ladder.webp (CC0)
+house_27,wardrobe,keep,verified clear match in topic context
+housework_3,vacuum cleaner,delete,brand product: Henry branded vacuum cleaner
+housework_4,sponge,replace,replaced bad v3 photo with verified Éponge_type_3_(1).jpg (CC BY-SA 3.0)
+housework_9,do the laundry,keep,verified clear match in topic context
+housework_11,wash the dishes,keep,verified clear match in topic context
+hvac_6,evaporator,keep,verified clear match in topic context
+hvac_9,filter cleaning,keep,verified clear match in topic context
+hvac_14,cold storage,delete,unclear: old brick factory exterior
+hygiene_2,conditioner,delete,wrong meaning: air conditioner units instead of hair conditioner
+hygiene_13,nail clippers,keep,verified clear match in topic context
+hygiene_16,sunscreen,delete,sensitive/awkward: shirtless person's back with tan line (duplicate)
+hygiene_17,take a shower,delete,wrong topic: dog sprayed with garden hose instead of human shower
+illness_0,fever,keep,verified clear match in topic context
+illness_3,headache,keep,verified clear match in topic context
+illness_13,diabetes,replace,replaced bad v3 photo with verified Glucose_meters.jpg (Public domain)
+intel_0,intelligence officer,delete,unclear: soldier next to drone on grass
+intel_5,target,replace,replaced bad v3 photo with verified Target_223_Savage_10FP_25_shot.jpg (CC BY-SA 3.0)
+intel_6,intelligence report,delete,unreadable 1918 typewritten document
+intel_9,enemy strength,delete,unreadable faded 19th-century yellow map
+intel_10,concealment,delete,wrong topic: cow in bushes instead of military concealment
+intel_11,deception,delete,unrelated/duplicate: suburban building under sky
+intel_14,informant,delete,unclear/staged costume roleplay
+intel_17,interrogation,keep,verified clear match in topic context
+interview_1,cover letter,delete,unrelated: 1870 handwritten envelope
+interview_2,job advertisement,delete,unrelated: vintage French poster
+interview_4,applicant,keep,verified clear match in topic context
+interview_9,skills,delete,wrong diagram: Leadership diagram instead of skills
+interview_10,strengths,delete,wrong topic: Rubin Observatory telescope strengths infographic
+iraqifood_14,kahi and geymar,replace,replaced bad v3 photo with verified Kaymak_in_Turkey.jpg (CC BY-SA 4.0)
+iraqifood_16,halawa,replace,"replaced bad v3 photo with verified Orient_sweets_(special_halva)_Samarkand,_Siyab.jpg (CC BY-SA 3.0)"
+iraqifood_17,laban,replace,replaced bad v3 photo with verified Fresh_ayran.jpg (CC BY-SA 3.0)
+iraqifood_18,Iraqi tea,replace,replaced bad v3 photo with verified Turkish_tea2.jpg (CC BY-SA 2.0)
+iraqifood_20,pickles,replace,replaced bad v3 photo with verified Gherkins_and_Onions.JPG (CC BY-SA 4.0)
+irregular_7,speak – spoke – spoken,keep,verified clear match in topic context
+irregular_15,sleep – slept – slept,keep,verified clear match in topic context
+irregular_16,drive – drove – driven,replace,replaced bad v3 photo with verified Convertible_Mercedes_Car_Driving_On_A_Highway.jpg (CC BY-SA 4.0)
+irregular_21,stand – stood – stood,delete,unrelated: hiking trail distance table
+irregular_28,win – won – won,delete,ambiguous: B&W smiling portrait does not show winning
+jobs_14,artist,keep,verified clear match in topic context
+jobs_17,guard,keep,verified clear match in topic context
+jobs_41,tailor,keep,verified clear match in topic context
+kitchen_0,plate,keep,verified clear match in topic context
+kitchen_1,bowl,replace,"replaced bad v3 photo with verified China,_Jiangxi_province,_Jingdezhen,_Ming_dynasty_(1368-1644),_Xuande_mark_-_Bowl_with_Decoration_of_the_""Three_Friends""_-_1953.631_-_Cleveland_Museum_of_Art.tif (CC0)"
+landmarks_13,tour guide,keep,verified clear match in topic context
+law_1,report a crime,delete,unrelated: tiny bar chart graphs
+law_2,complaint,delete,unrelated/duplicate: scaffolding at night
+law_3,witness,delete,unrelated: men fighting/pushing against wall
+law_12,verdict,delete,unclear: dark 17th-century tavern/courtroom painting
+law_17,evidence,delete,ambiguous: street tape without clear evidence
+lifeevents_3,get a job,delete,unrelated: Japanese beer menu chalkboard
+lifeevents_4,fall in love,delete,unclear: mirrored upside-down skywriting
+lifeevents_12,travel abroad,delete,ambiguous: empty beach does not show traveling abroad
+lifeevents_13,get divorced,delete,unreadable 1923 newspaper clipping
+lifeevents_17,birthday,keep,verified clear match in topic context
+lifeevents_19,raise a family,delete,"ambiguous: old ethnographic portrait, not clearly raising a family"
+livingroom_2,coffee table,keep,verified clear match in topic context
+livingroom_4,remote control,delete,brand/duplicate: Samsung branded remote control (also shared with hvac_8)
+livingroom_8,ceiling light,delete,unrelated: outdoor yellow industrial street beacon
+livingroom_15,air conditioner,keep,verified clear match in topic context
+makedo_0,make a cake,delete,"unrelated/duplicate: finished Wikidata birthday cake, nobody making a cake"
+mapread_0,military map,keep,verified clear match in topic context
+mapread_6,scale,delete,unrelated/duplicate: bunch of tulips
+mapread_7,map symbols,delete,unrelated: decorative geometric floor tiles
+mapread_17,route,delete,unrelated: passenger bus on street
+mapread_20,pace count,delete,"ambiguous: soldiers reading map, does not show pace count"
+materials_4,water,delete,wrong meaning/duplicate: water buffalo
+materials_5,steel bars,replace,replaced bad v3 photo with verified A_bunch_of_rebar.jpg (CC BY-SA 4.0)
+math_0,plus,keep,verified CC0 card
+math_1,minus,keep,redrawn CC0 card to fix missing font glyph
+math_2,times,keep,verified CC0 card
+math_3,divided by,keep,verified CC0 card
+math_4,equals,keep,verified CC0 card
+math_5,addition,keep,verified CC0 card
+math_6,subtraction,keep,redrawn CC0 card to fix missing font glyph
+math_7,multiplication,keep,verified CC0 card
+math_8,division,keep,verified CC0 card
+math_9,fraction,keep,verified CC0 card
+math_11,percentage,keep,verified CC0 card
+math_12,equation,keep,verified CC0 card
+math_13,answer,keep,redrawn CC0 card to fix missing font glyph
+math_14,average,keep,redrawn CC0 card to fix missing font glyph
+math_15,squared,keep,verified CC0 card
+math_17,even number,keep,verified CC0 card
+math_18,odd number,keep,verified CC0 card
+measures_0,centimetre,keep,verified CC0 card
+measures_1,metre,keep,verified CC0 card
+measures_2,kilometre,keep,verified CC0 card
+measures_3,inch,keep,verified CC0 card
+measures_4,gram,keep,verified CC0 card
+measures_5,kilogram,keep,verified CC0 card
+measures_6,ton,keep,verified CC0 card
+measures_7,litre,keep,verified CC0 card
+measures_8,millilitre,keep,verified CC0 card
+measures_9,degree Celsius,keep,verified CC0 card
+measures_10,length,delete,unrelated/duplicate: bicycle crankset
+measures_11,width,delete,blank/obscure: thin curved line drawing on white
+measures_12,height,keep,verified clear match in topic context
+measures_13,depth,delete,wrong meaning/duplicate: depth charge splash in ocean
+measures_14,weight,replace,replaced bad v3 photo with verified Balance_à_tabac_1850.JPG (CC BY-SA 3.0)
+measures_15,area,delete,unrelated/duplicate: dark hillside silhouette
+measures_18,half,keep,verified CC0 card
+measures_19,quarter,keep,verified CC0 card
+measures_20,per cent,keep,verified CC0 card
+measures_21,double,keep,verified CC0 card
+meatspice_2,chicken breast,delete,inaccurate: whole hanging raw chickens instead of chicken breast
+medequip_7,oxygen cylinder,keep,verified clear match in topic context
+media_1,TV channel,delete,wrong meaning/duplicate: waterway channel posts instead of TV channel
+media_11,breaking news,delete,brand TV graphic: CBS News Bulletin
+media_13,social media,keep,verified clear match in topic context
+media_14,fake news,keep,verified clear match in topic context
+medicine_10,dose,delete,wrong meaning: Italian street sign Calle del Dose
+medicine_11,side effects,delete,unrelated: aerial view of tornado damage
+medicine_12,after meals,delete,obscure: weird vintage cartoon
+metalwork_15,bending,keep,verified clear match in topic context
+milaircraft_16,wingman,delete,unclear: lone biplane near wall
+mileng_3,HESCO barrier,keep,verified clear match in topic context
+mileng_4,concrete barrier,keep,verified clear match in topic context
+mileng_7,barbed wire,keep,verified clear match in topic context
+mileng_10,river crossing,keep,verified clear match in topic context
+mileng_15,route repair,replace,replaced bad v3 photo with verified CatD9T.jpg (CC BY-SA 2.0)
+milradio_3,frequency,delete,ambiguous/duplicate: antique wooden radio box
+milradio_6,secure channel,delete,unrelated: ordinary apartment building
+milradio_10,radio silence,delete,brand/wrong meaning: rock band Radio Silence on stage (duplicate)
+milradio_14,radio net,delete,unclear: dark military dome building
+milradio_16,emergency frequency,delete,unrelated: white coastal lighthouse building
+milsupply_3,rations,replace,replaced bad v3 photo with verified MRE_7862.jpg (CC BY-SA 4.0)
+milsupply_11,supply route,keep,verified clear match in topic context
+navalbase_5,berth,keep,verified clear match in topic context
+navalbase_11,channel,delete,unclear/duplicate: marshy canal posts
+navalbase_17,customs,delete,wrong context/duplicate: airport passenger luggage belt instead of naval base customs
+navyforces_14,sonar operator,keep,verified clear match in topic context
+navyforces_15,engineer officer,delete,unrelated: casual man in shorts pointing at paper on wall
+navyforces_18,naval academy,keep,verified clear match in topic context
+navyranks_0,seaman,delete,unreadable dense historical sleeve patch chart
+navyranks_3,ensign,delete,wrong meaning: naval ensign flag instead of Ensign officer rank
+navyranks_4,lieutenant junior grade,keep,verified clear match in topic context
+navyranks_6,lieutenant commander,keep,verified clear match in topic context
+navyranks_7,commander,delete,wrong object: unit emblem patch instead of Commander rank insignia
+navyranks_8,captain,keep,verified clear match in topic context
+navyranks_9,commodore,delete,unclear to beginners: plain pennant flag without rank context
+navyranks_10,rear admiral,delete,unclear to beginners: plain red-white flag without rank context
+navyranks_11,vice admiral,keep,verified clear match in topic context
+navyranks_13,fleet admiral,delete,unclear to beginners: stylized anchor banner without rank context
+networks_1,internet,keep,verified clear match in topic context
+networks_7,network cable,keep,verified clear match in topic context
+networks_11,IP address,delete,screenshot: Wikipedia IP block notice
+networks_12,LAN,delete,unclear: messy tangled cables on dirty floor
+networks_13,WAN,replace,replaced bad v3 photo with verified LAN_WAN_scheme.svg (CC BY-SA 3.0)
+networks_16,bandwidth,delete,unreadable cropped vintage graph
+networks_18,ping,delete,wrong meaning: ping-pong player instead of network ping
+networks_19,connection,delete,unrelated/violent clipart: rifles over globe
+networks_20,domain name,delete,brand/spam banner: worase.com
+numbers_0,one,keep,verified CC0 card
+numbers_1,two,keep,verified CC0 card
+numbers_2,three,keep,verified CC0 card
+numbers_3,four,keep,verified CC0 card
+numbers_4,five,keep,verified CC0 card
+numbers_5,six,keep,verified CC0 card
+numbers_6,seven,keep,verified CC0 card
+numbers_7,eight,keep,verified CC0 card
+numbers_8,nine,keep,verified CC0 card
+numbers_9,ten,keep,verified CC0 card
+numbers_10,eleven,keep,verified CC0 card
+numbers_11,twelve,keep,verified CC0 card
+numbers_12,thirteen,keep,verified CC0 card
+numbers_13,fourteen,keep,verified CC0 card
+numbers_14,fifteen,keep,verified CC0 card
+numbers_15,sixteen,keep,verified CC0 card
+numbers_16,seventeen,keep,verified CC0 card
+numbers_17,eighteen,keep,verified CC0 card
+numbers_18,nineteen,keep,verified CC0 card
+numbers_19,twenty,keep,verified CC0 card
+numbers_20,thirty,keep,verified CC0 card
+numbers_21,forty,keep,verified CC0 card
+numbers_22,fifty,keep,verified CC0 card
+numbers_23,one hundred,keep,verified CC0 card
+numbers_24,one thousand,keep,verified CC0 card
+office_5,printer,keep,verified clear match in topic context
+office_9,report,delete,document/brand: unreadable 1981 report cover with Mercedes-Benz logo
+office_10,chart,keep,verified clear match in topic context
+operations_2,attack,delete,brand/wrong meaning: heavy metal band ATTACK poster
+operations_7,retreat,delete,wrong meaning: smiling hikers on mountain retreat
+operations_16,surrender,keep,verified clear match in topic context
+operations_18,wounded,replace,replaced bad v3 photo with verified Medics-p013020.jpg (Public domain)
+operations_19,ally,delete,political propaganda poster: our RED ARMY ally
+operations_22,front line,keep,verified clear match in topic context
+operations_29,curfew,delete,unclear/news screenshot: SWAT vehicle with broadcast logo (duplicate)
+opposites_0,big,replace,replaced bad v3 photo with verified African_Elephant_(Loxodonta_africana)_male_(17289351322).jpg (CC BY-SA 2.0)
+opposites_2,hot,replace,replaced bad v3 photo with verified Large_bonfire.jpg (CC BY-SA 3.0)
+opposites_4,fast,keep,verified clear match in topic context
+opposites_11,closed,keep,verified clear match in topic context
+opposites_15,empty,keep,verified clear match in topic context
+opposites_19,dry,replace,replaced bad v3 photo with verified Lac_de_l'Entonnoir_-_img_49473.jpg (CC BY-SA 4.0)
+opposites_22,heavy,replace,replaced bad v3 photo with verified Man_lifting_a_heavy_barbell.jpg (CC0)
+opposites_24,tall,delete,pun/unclear: tall sailing ship does not clearly teach tall
+ordinals_0,first,keep,verified CC0 card
+ordinals_1,second,keep,verified CC0 card
+ordinals_2,third,keep,verified CC0 card
+ordinals_3,fourth,keep,verified CC0 card
+ordinals_4,fifth,keep,verified CC0 card
+ordinals_5,sixth,keep,verified CC0 card
+ordinals_6,seventh,keep,verified CC0 card
+ordinals_7,eighth,keep,verified CC0 card
+ordinals_8,ninth,keep,verified CC0 card
+ordinals_9,tenth,keep,verified CC0 card
+ordinals_10,twelfth,keep,verified CC0 card
+ordinals_11,twentieth,keep,verified CC0 card
+ordinals_12,last,keep,redrawn CC0 card to fix missing font glyph
+ordinals_13,the first of January,keep,verified CC0 card
+ordinals_14,What's the date today?,delete,unrelated: plain white office building
+ordinals_15,in 2024,keep,verified CC0 card
+ordinals_16,on Monday,keep,verified CC0 card
+ordinals_17,in July,keep,verified CC0 card
+ordinals_18,at nine o'clock,keep,verified CC0 card
+ordinals_19,century,keep,verified CC0 card
+ordinals_20,decade,keep,verified CC0 card
+organs_0,brain,keep,verified clear match in topic context
+organs_1,heart,keep,verified clear match in topic context
+organs_3,stomach,replace,replaced bad v3 photo with verified Gray1046.svg (Public domain)
+organs_5,kidneys,keep,verified clear match in topic context
+organs_8,skull,replace,replaced bad v3 photo with verified VolRenderShearWarp.gif (CC BY-SA 3.0)
+organs_12,blood,keep,verified clear match in topic context
+organs_13,vein,replace,replaced bad v3 photo with verified Vein_(retouched).svg (CC BY-SA 3.0)
+organs_14,artery,replace,replaced bad v3 photo with verified Artery.svg (CC BY-SA 3.0)
+organs_15,joint,delete,wrong/inappropriate: anatomy book text about testicle instead of joint
+organs_16,nerve,keep,verified clear match in topic context
+organs_17,throat,keep,verified clear match in topic context
+organs_18,skin,replace,replaced bad v3 photo with verified Human_skin_structure.jpg (CC BY-SA 3.0)
+peacekeeping_0,United Nations,delete,unclear: military wreath ceremony with no UN emblem/helmets
+peacekeeping_4,allies,delete,unclear: faded wall graffiti mural
+peacekeeping_5,joint operation,delete,document: Persian newspaper clipping
+peacekeeping_6,liaison officer,keep,verified clear match in topic context
+peacekeeping_12,buffer zone,keep,verified clear match in topic context
+peacekeeping_13,observer,delete,wrong topic: space satellite instead of peacekeeping observer
+peacekeeping_16,refugee camp,keep,verified clear match in topic context
+pets_13,hen,replace,replaced bad v3 photo with verified Male_and_female_chicken_sitting_together.jpg (CC BY-SA 2.0)
+pets_24,calf,keep,verified clear match in topic context
+phrasal_0,turn on,keep,verified clear match in topic context
+phrasal_14,fill in,delete,unrelated: smiling man in blue beanie
+phrasal_16,hold on,delete,unclear: man in vintage coat holding handrail
+phrasal_26,come back,delete,unrelated: old B&W movie still
+plumbing_2,tap,replace,replaced bad v3 photo with verified Wasserhahn.jpg (Attribution)
+plumbing_8,leak,delete,unrelated/duplicate: tree bark/fungus instead of leak
+plumbing_9,blocked drain,delete,"unrelated: workers sweeping dry sidewalk, no blocked drain"
+plumbing_13,water heater,replace,replaced bad v3 photo with verified Active_Indirect_Water_Heater_Diagram.svg (CC BY-SA 3.0)
+prepositions_0,in,keep,verified CC0 card
+prepositions_1,on,keep,verified CC0 card
+prepositions_2,under,keep,verified CC0 card
+prepositions_3,behind,keep,verified CC0 card
+prepositions_4,in front of,keep,verified CC0 card
+prepositions_5,next to,keep,verified CC0 card
+prepositions_6,between,keep,verified CC0 card
+prepositions_7,above,keep,verified CC0 card
+prepositions_8,below,keep,verified CC0 card
+prepositions_9,near,keep,verified CC0 card
+prepositions_10,far from,keep,verified CC0 card
+prepositions_11,opposite,keep,verified CC0 card
+prepositions_12,around,keep,verified CC0 card
+prepositions_13,across,keep,verified CC0 card
+prepositions_14,through,keep,verified CC0 card
+prepositions_15,into,keep,verified CC0 card
+prepositions_16,out of,keep,verified CC0 card
+prepositions_17,against,keep,verified CC0 card
+prepositions_18,inside,keep,verified CC0 card
+prepositions_19,outside,keep,verified CC0 card
+presentation_2,chart,keep,verified clear match in topic context
+presentation_3,graph,keep,verified clear match in topic context
+presentation_10,"Good morning, everyone.",delete,unrelated: crowded Japanese train platform
+presentation_13,Let's move on to…,delete,unrelated/duplicate: empty EV parking lot
+presentation_16,Any questions?,delete,ambiguous: headshot of smiling man
+production_4,separator,delete,wrong topic: small kitchen cream separator instead of oil/gas separator
+production_17,temperature,replace,replaced bad v3 photo with verified Mercury_Thermometer.jpg (CC BY-SA 3.0)
+production_18,production rate,delete,unrelated: 1950s Ronald Reagan TV ad
+production_20,barrels per day,keep,verified clear match in topic context
+products_1,diesel,replace,replaced bad v3 photo with verified Red_diesel_tank.jpg (CC BY 2.0)
+products_12,sulfur,keep,verified clear match in topic context
+quantifiers_0,some bread,keep,verified clear match in topic context
+quantifiers_1,any milk,keep,verified clear match in topic context
+quantifiers_3,many cars,keep,verified clear match in topic context
+quantifiers_4,much water,delete,wrong meaning/duplicate: water buffalo
+quantities_0,a loaf of bread,replace,replaced bad v3 photo with verified Korb_mit_Brötchen.JPG (CC BY-SA 3.0)
+quantities_2,a bottle of water,keep,verified clear match in topic context
+quantities_4,a box of tissues,keep,verified clear match in topic context
+quantities_5,a carton of milk,delete,wrong container: antique glass milk bottle instead of milk carton
+quantities_8,a bar of chocolate,keep,verified clear match in topic context
+quantities_9,a bar of soap,keep,verified clear match in topic context
+quantities_11,a roll of toilet paper,replace,replaced bad v3 photo with verified Toiletpapier_(Gobran111).jpg (CC BY 2.5)
+quantities_13,a cup of tea,keep,verified clear match in topic context
+quantities_14,a glass of water,replace,replaced bad v3 photo with verified Clean_water_for_a_village_in_West_Lombok_(10686572086).jpg (CC BY 2.0)
+quantities_15,a spoonful of sugar,delete,unrelated: rock concert stage
+quantities_19,a little,delete,unrelated: auditorium of soldiers
+quantities_22,How many do you need?,delete,unrelated: graphic bubbles WANT/MUST HAVE/NEED
+ranks_3,staff sergeant,keep,verified clear match in topic context
+ranks_4,warrant officer,keep,verified clear match in topic context
+ranks_5,second lieutenant,delete,unclear: silver leaf ornament unrecognizable as 2nd Lieutenant rank
+ranks_7,captain,delete,wrong topic/duplicate: naval ship captain on bridge instead of army captain
+ranks_8,major,delete,unclear: B&W man at desk with no visible Major insignia
+ranks_9,lieutenant colonel,delete,unrelated: empty European city street
+ranks_10,colonel,delete,unrelated: Dominican Republic coat of arms
+ranks_12,major general,delete,unclear: back view of officers walking down street
+ranks_13,lieutenant general,delete,unclear: old B&W portrait with no visible rank insignia
+ranks_16,admiral,delete,wrong meaning: Red Admiral butterfly instead of naval admiral
+ranks_18,promotion,keep,verified clear match in topic context
+refinery_4,heat exchanger,keep,verified clear match in topic context
+refinery_10,pipe rack,replace,replaced bad v3 photo with verified HDPE_Pipeline_in_a_harsh_Australian_environment.jpg (CC BY-SA 4.0)
+refinery_17,sample,delete,unrelated: antique embroidered fabric cloth
+refinery_20,cracking unit,replace,replaced bad v3 photo with verified Fluid_Catalytic_Cracker.gif (Public domain)
+religion_3,prayer,keep,verified clear match in topic context
+religion_6,imam,keep,verified clear match in topic context
+religion_7,the Holy Quran,keep,verified clear match in topic context
+religion_12,Eid al-Fitr,keep,verified clear match in topic context
+religion_13,Eid al-Adha,keep,verified clear match in topic context
+religion_16,wedding,keep,verified clear match in topic context
+religion_19,Eid Mubarak!,delete,cropped text: Arabic Eid Mubarak calligraphy clipped at top and bottom
+renting_4,landlord,delete,unrelated: ancient Chinese carriage painting
+renting_5,tenant,delete,unrelated: B&W wooden shack/outhouse
+renting_6,lease,delete,commercial ad: real estate sign with phone number and zifkinrealty.com
+renting_9,electricity bill,replace,replaced bad v3 photo with verified Yipwm_1b_(7691592010).jpg (CC BY-SA 2.0)
+renting_10,water bill,delete,wrong meaning/duplicate: water buffalo
+renting_11,furnished,keep,verified clear match in topic context
+renting_16,floor,replace,replaced bad v3 photo with verified 2019.07.10_metro_California-housing_Blog-post_related.webp (CC BY-SA 4.0)
+reports_4,location,keep,verified clear match in topic context
+restaurant_3,table,delete,unrelated: red patterned wallpaper/tablecloth
+restaurant_4,order,delete,unrelated: zen stones in ocean
+restaurant_6,tip,delete,unrelated: two men playing guitar outdoors
+restaurant_16,salty,delete,ambiguous: dried fish pile does not clearly teach salty
+restaurant_18,bitter,delete,brand/wrong meaning: black car instead of bitter taste
+routines_1,make the bed,keep,verified clear match in topic context
+routines_3,brush your teeth,keep,verified clear match in topic context
+routines_5,make breakfast,delete,inaccurate: people eating at restaurant instead of making breakfast
+routines_6,drink coffee,keep,verified clear match in topic context
+routines_7,take the bus,keep,verified clear match in topic context
+routines_10,have lunch,keep,verified clear match in topic context
+routines_12,do the laundry,keep,verified clear match in topic context
+routines_14,cook dinner,replace,replaced bad v3 photo with verified Agdz-rosino-05.jpg (CC BY-SA 2.0)
+routines_15,wash the dishes,keep,verified clear match in topic context
+routines_16,watch TV,delete,unrelated: 1950s crowded B&W street scene
+routines_17,call a friend,delete,unrelated: crow standing on sidewalk
+routines_18,go for a walk,delete,unclear: camouflaged person hidden in jungle foliage
+routines_19,go to sleep,delete,unrelated: back of T-shirt with Sleep Under the Net text
+safety_1,safety goggles,keep,verified clear match in topic context
+safety_10,emergency exit,keep,verified clear match in topic context
+safety_15,toxic,replace,replaced bad v3 photo with verified GHS-pictogram-skull.svg (Public domain)
+safety_16,radioactive,replace,replaced bad v3 photo with verified Alfa_beta_gamma_radiation_penetration.svg (CC BY 2.5)
+safety_24,work permit,delete,unreadable 19th-century parchment document
+school_31,chemistry,keep,verified clear match in topic context
+school_40,certificate,delete,document/personal info: Russian karate diploma with personal name
+shapes_0,circle,keep,verified CC0 card
+shapes_1,square,keep,verified CC0 card
+shapes_2,triangle,keep,verified CC0 card
+shapes_3,star,keep,verified CC0 card
+shapes_4,heart,keep,verified CC0 card
+shapes_5,diamond,keep,verified CC0 card
+shapes_6,line,keep,verified CC0 card
+shapes_7,arrow,keep,verified CC0 card
+shapes_8,crescent,keep,verified CC0 card
+shapes_9,cube,keep,verified CC0 card
+shapes_10,dot,keep,verified CC0 card
+shapes_11,cross,keep,verified CC0 card
+shipparts_4,hull,delete,wrong meaning: white house in town of Hull instead of ship hull
+shipparts_9,keel,keep,verified clear match in topic context
+shipparts_24,periscope,keep,verified clear match in topic context
+shoes_3,boots,keep,verified clear match in topic context
+shoes_13,ring,keep,verified clear match in topic context
+shoes_16,thread,keep,verified clear match in topic context
+shoes_17,needle,keep,verified clear match in topic context
+shopping_11,box,replace,replaced bad v3 photo with verified Box.agr.jpg (CC BY-SA 3.0)
+site_1,foundation,keep,verified clear match in topic context
+site_5,slab,replace,replaced bad v3 photo with verified Suspended-slab-formwork.jpg (CC BY 2.5)
+smartphone_2,charge,keep,verified clear match in topic context
+smartphone_8,update,delete,wrong diagram/duplicate: Bitcoin Lightning diagram instead of update
+smartphone_10,screenshot,delete,blank/defective: almost completely white empty screen
+smartphone_14,group chat,delete,sensitive/political: real US political Signal chat leak screenshot
+smartphone_17,share,delete,wrong meaning: 1906 mining stock share certificate
+smartphone_23,fake news,keep,verified clear match in topic context
+software_0,operating system,delete,unclear: dark cluttered desk photo
+software_6,double-click,keep,verified clear match in topic context
+software_7,drag,delete,wrong meaning: drag performer on stage instead of mouse drag
+software_8,copy and paste,delete,unrelated: protest sign reading Copy Paste
+software_9,delete,delete,unrelated: B&W concert photo of shouting man
+software_13,install,keep,verified clear match in topic context
+software_14,update,delete,wrong diagram/duplicate: Bitcoin Lightning diagram instead of update
+software_16,shut down,delete,unrelated: outdoor protesters rally
+software_23,backup,delete,unrelated: burned/melted desktop PC case
+software_26,bug,delete,unreadable archival notebook page at card size
+sports_7,hockey,keep,verified clear match in topic context
+sports_15,skiing,keep,verified clear match in topic context
+sports_26,gold medal,delete,inaccurate: appears silver/grey rather than gold medal
+subjects_3,chemistry,delete,unclear: old B&W empty classroom
+subjects_8,Arabic,keep,verified clear match in topic context
+subjects_10,physical education,keep,verified clear match in topic context
+subjects_11,art,keep,verified clear match in topic context
+subjects_16,lecturer,replace,replaced bad v3 photo with verified ADFA_Lecture_Theatres.jpg (CC BY-SA 3.0)
+subjects_18,assignment,delete,wrong meaning: antique wax-sealed legal deed
+subjects_19,research,delete,unrelated: plain concrete building exterior
+supermarket_9,discount,delete,unrelated: sidewalk outside small kiosk
+supermarket_17,packet,delete,unrelated: historic European building facade
+survey_9,stake,replace,replaced bad v3 photo with verified -BLMcareers_(21678771368)_crop.jpg (Public domain)
+survey_10,length,delete,unrelated/duplicate: bicycle crankset
+survey_12,height,keep,verified clear match in topic context
+survey_13,area,delete,unrelated/duplicate: dark hillside silhouette
+survey_16,level (height),keep,verified clear match in topic context
+tactics_2,flank,delete,wrong meaning: grilled flank steak instead of military flank
+tactics_4,column,replace,replaced bad v3 photo with verified Flickr_-_The_U.S._Army_-_Convoy_Operations.jpg (Public domain)
+tactics_8,move,delete,unrelated/duplicate: empty EV parking lot
+tactics_10,fall back,delete,unclear: dry dirt field with tiny distant hikers
+tactics_11,rally point,delete,"ambiguous: soldiers around vehicle, does not clearly show rally point"
+tactics_14,overwatch,delete,brand/video game: Overwatch game expo booth
+tactics_15,360 security,delete,unrelated: soldiers checking clipboard on wall
+tactics_17,night movement,keep,verified clear match in topic context
+tactics_18,axis of advance,delete,unclear: WWII artillery gun on trailer
+tactics_19,objective,delete,ambiguous: lone soldier near vehicle
+takegethave_0,take a photo,replace,replaced bad v3 photo with verified Photographer_Photographing_Nevada_Mountains.jpg (CC BY-SA 4.0)
+tccc_0,casualty,keep,verified clear match in topic context
+tccc_5,pressure bandage,keep,verified clear match in topic context
+tccc_10,breathing,replace,replaced bad v3 photo with verified CPR_training-04.jpg (CC BY-SA 2.0 fr)
+tccc_15,splint,replace,replaced bad v3 photo with verified Ankle_foot_orthosis_splint.JPG (CC BY-SA 4.0)
+tccc_19,casualty card,keep,verified clear match in topic context
+tccc_21,care under fire,keep,verified clear match in topic context
+tech_11,battery,replace,replaced bad v3 photo with verified AA_matchstick-1.jpg (CC BY-SA 3.0)
+tech_19,internet,keep,verified clear match in topic context
+tech_24,app,delete,bad visual: dark Commons crash error popup
+telecom_6,roaming,delete,brand screen: T-Mobile UK / Hilton HHonors phone screen
+telecom_11,top-up card,delete,wrong object: blue ticket kiosk instead of top-up card
+telecom_18,frequency,delete,ambiguous/duplicate: antique wooden radio box
+time_0,alarm clock,keep,verified clear match in topic context
+time_1,one o'clock,keep,verified CC0 card
+time_4,calendar,delete,unrecognizable ornate gilded museum trinket
+time_5,morning,keep,verified clear match in topic context
+time_7,evening,keep,verified clear match in topic context
+time_9,Saturday,keep,verified CC0 card
+time_10,Sunday,keep,verified CC0 card
+time_11,Monday,keep,verified CC0 card
+time_12,Tuesday,keep,verified CC0 card
+time_13,Wednesday,keep,verified CC0 card
+time_14,Thursday,keep,verified CC0 card
+time_15,Friday,keep,verified CC0 card
+time_16,January,keep,verified CC0 card
+time_17,February,keep,verified CC0 card
+time_18,March,keep,verified CC0 card
+time_19,April,keep,verified CC0 card
+time_20,May,keep,verified CC0 card
+time_21,June,keep,verified CC0 card
+time_22,July,keep,verified CC0 card
+time_23,August,keep,verified CC0 card
+time_24,September,keep,verified CC0 card
+time_25,October,keep,verified CC0 card
+time_26,November,keep,verified CC0 card
+time_27,December,keep,verified CC0 card
+timeprep_1,at night,keep,verified clear match in topic context
+timeprep_5,on my birthday,replace,replaced bad v3 photo with verified Delicious_Birthday_Cake_(14346969741).jpg (CC BY 2.0)
+tools_5,electric drill,keep,verified clear match in topic context
+tools_18,ladder,replace,replaced bad v3 photo with verified Ladder.webp (CC0)
+training_1,push-ups,keep,verified clear match in topic context
+training_8,target,replace,replaced bad v3 photo with verified Target_223_Savage_10FP_25_shot.jpg (CC BY-SA 3.0)
+training_10,field exercise,replace,replaced bad v3 photo with verified SPMAGTF_19.2_Trains_with_Italians_in_Joint_Stars_190514-M-GJ479-0102.jpg (Public domain)
+training_12,instructor,keep,verified clear match in topic context
+training_14,course,delete,wrong meaning: forest river watercourse instead of training course
+training_15,graduation,keep,verified clear match in topic context
+transport_13,subway,replace,replaced bad v3 photo with verified Seoul-metro-2009-20180916-103548.jpg (CC BY-SA 4.0)
+travel_3,departure,replace,replaced bad v3 photo with verified Fallblattanzeigetafel_ausschnitt_ffm_hbf.jpg (CC BY-SA 3.0)
+travel_6,tent,keep,verified clear match in topic context
+travel_12,sunscreen,delete,sensitive/awkward: shirtless person's back with tan line (duplicate)
+travelphrases_1,Call the police!,delete,ambiguous: police officers sitting in classroom
+travelphrases_2,Call an ambulance!,keep,verified clear match in topic context
+uav_5,live video feed,delete,unrelated: Space Invaders game on dark auditorium screen
+uav_6,camera payload,replace,replaced bad v3 photo with verified MQ-9_Reaper_UAV_(cropped).jpg (Public domain)
+uav_10,data link,delete,unrelated: people in conference auditorium
+uav_11,signal loss,delete,unrelated: distant wind turbine on grassy hill
+uav_14,range,delete,wrong meaning: mountain range instead of drone flight range
+uav_16,recovery,delete,wrong topic: armored tank recovery vehicle instead of drone recovery
+uav_17,counter-drone system,keep,verified clear match in topic context
+uav_19,waypoint,keep,verified clear match in topic context
+ukus_0,lift / elevator,replace,"replaced bad v3 photo with verified Spalding_Building,_Portland,_Oregon_(2012)_-_15.JPG (CC BY-SA 3.0)"
+ukus_1,flat / apartment,replace,replaced bad v3 photo with verified 2019.07.10_metro_California-housing_Blog-post_related.webp (CC BY-SA 4.0)
+ukus_5,crisps / chips,keep,verified clear match in topic context
+ukus_7,trousers / pants,keep,verified clear match in topic context
+ukus_9,post / mail,replace,replaced bad v3 photo with verified HK_Postman_Collect_Letters.JPG (Public domain)
+ukus_12,underground / subway,replace,replaced bad v3 photo with verified Seoul-metro-2009-20180916-103548.jpg (CC BY-SA 4.0)
+ukus_13,mobile / cell phone,keep,verified clear match in topic context
+warehouse_9,barcode scanner,delete,unclear: self-checkout/info kiosk instead of barcode scanner
+warehouse_12,tracking,delete,unrelated: creepy dark B&W face still
+warehouse_13,weight,replace,replaced bad v3 photo with verified Balance_à_tabac_1850.JPG (CC BY-SA 3.0)
+warehouse_16,delivery note,delete,wrong era: ancient cuneiform clay tablet instead of delivery note
+warehouse_17,fragile,delete,ambiguous: collapsed cardboard boxes with no fragile label
+warehouse_21,customs clearance,delete,wrong context/duplicate: airport passenger luggage belt instead of freight customs
+weapons_15,target,replace,replaced bad v3 photo with verified Target_223_Savage_10FP_25_shot.jpg (CC BY-SA 3.0)
+weather_12,temperature,replace,replaced bad v3 photo with verified Mercury_Thermometer.jpg (CC BY-SA 3.0)
+weather_19,wind,delete,brand/wrong meaning: German pop group Wind on stage
+workshop_8,diagnostic scanner,replace,replaced bad v3 photo with verified MaxScan_OE509_img95.jpg (Public domain)
+workshop_11,air filter,keep,verified clear match in topic context
+workshop_13,wheel balancing,delete,wrong meaning: DIY self-balancing robot instead of car wheel balancing
+workshop_19,invoice,delete,unreadable archival 18th-century bill (duplicate)
